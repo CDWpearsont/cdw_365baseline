@@ -1,14 +1,14 @@
 {
-  "passwordRequired": false,
+  "firewallBlockAllIncoming": true,
   "passwordBlockSimple": false,
-  "deviceThreatProtectionRequiredSecurityLevel": "unavailable",
-  "systemIntegrityProtectionEnabled": false,
-  "passwordRequiredType": "deviceDefault",
   "displayName": "MacOS - CDW Baseline - Compliance - U - Device Security - v1.0",
+  "deviceThreatProtectionRequiredSecurityLevel": "unavailable",
+  "deviceThreatProtectionEnabled": false,
   "storageRequireEncryption": true,
-  "firewallEnabled": true,
+  "systemIntegrityProtectionEnabled": false,
+  "passwordRequired": false,
   "@odata.type": "#microsoft.graph.macOSCompliancePolicy",
   "firewallEnableStealthMode": false,
-  "firewallBlockAllIncoming": true,
-  "deviceThreatProtectionEnabled": false
+  "firewallEnabled": true,
+  "passwordRequiredType": "deviceDefault"
 }
