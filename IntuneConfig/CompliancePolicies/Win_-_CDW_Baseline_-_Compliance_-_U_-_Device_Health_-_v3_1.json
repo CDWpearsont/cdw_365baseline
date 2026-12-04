@@ -1,14 +1,14 @@
 {
-  "passwordRequiredType": "deviceDefault",
-  "codeIntegrityEnabled": true,
+  "passwordBlockSimple": false,
   "passwordRequiredToUnlockFromIdle": false,
-  "earlyLaunchAntiMalwareDriverEnabled": false,
-  "storageRequireEncryption": false,
-  "passwordRequired": false,
-  "bitLockerEnabled": true,
   "displayName": "Win - CDW Baseline - Compliance - U - Device Health - v3.1",
-  "requireHealthyDeviceReport": false,
-  "@odata.type": "#microsoft.graph.windows10CompliancePolicy",
   "secureBootEnabled": true,
-  "passwordBlockSimple": false
+  "passwordRequired": false,
+  "earlyLaunchAntiMalwareDriverEnabled": false,
+  "@odata.type": "#microsoft.graph.windows10CompliancePolicy",
+  "passwordRequiredType": "deviceDefault",
+  "bitLockerEnabled": true,
+  "codeIntegrityEnabled": true,
+  "requireHealthyDeviceReport": false,
+  "storageRequireEncryption": false
 }

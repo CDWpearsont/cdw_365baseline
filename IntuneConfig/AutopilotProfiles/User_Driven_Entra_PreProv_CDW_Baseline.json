@@ -1,30 +1,30 @@
 {
-  "deviceNameTemplate": "%SERIAL%",
-  "displayName": "User Driven Entra PreProv CDW Baseline",
-  "outOfBoxExperienceSettings": {
-    "skipKeyboardSelectionPage": true,
-    "hideEscapeLink": true,
-    "hidePrivacySettings": true,
-    "deviceUsageType": "singleUser",
-    "hideEULA": true,
-    "userType": "standard"
-  },
+  "deviceType": "windowsPc",
+  "extractHardwareHash": true,
+  "preprovisioningAllowed": true,
+  "enableWhiteGlove": true,
   "@odata.type": "#microsoft.graph.azureADWindowsAutopilotDeploymentProfile",
+  "displayName": "User Driven Entra PreProv CDW Baseline",
+  "language": "os-default",
   "enrollmentStatusScreenSettings": null,
   "description": "",
-  "language": "os-default",
+  "deviceNameTemplate": "%SERIAL%",
+  "locale": "os-default",
   "outOfBoxExperienceSetting": {
-    "keyboardSelectionPageSkipped": true,
     "privacySettingsHidden": true,
+    "userType": "standard",
+    "keyboardSelectionPageSkipped": true,
     "deviceUsageType": "singleUser",
-    "escapeLinkHidden": true,
     "eulaHidden": true,
-    "userType": "standard"
+    "escapeLinkHidden": true
   },
   "hardwareHashExtractionEnabled": true,
-  "enableWhiteGlove": true,
-  "deviceType": "windowsPc",
-  "preprovisioningAllowed": true,
-  "locale": "os-default",
-  "extractHardwareHash": true
+  "outOfBoxExperienceSettings": {
+    "skipKeyboardSelectionPage": true,
+    "userType": "standard",
+    "hideEscapeLink": true,
+    "deviceUsageType": "singleUser",
+    "hideEULA": true,
+    "hidePrivacySettings": true
+  }
 }
