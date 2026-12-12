@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:27:42+00:00",
-  "sourceCommit": "de4976a1f9c53547c4ba78b07c82710ac3be32ab",
+  "generatedAt": "2026-12-12T19:17:02+00:00",
+  "sourceCommit": "198e81b18dcbd8e4bddf39dbc152946e1a3b0487",
   "counts": {
     "policies": 265,
     "bundles": 35,
@@ -4441,7 +4441,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:b45190f42a4f95fae6a55b720ab3691918f24e60aef47259ac5cd3a90e34d9c2",
+      "policyHash": "sha256:b3587ae89bea28fb6e4058f7848ba4943f82481e1932b94dc8ae536adf4e578d",
       "contentHash": "sha256:1667546a637ef45d53f192e085b81a6da2d125f4df92d3322fa2f14f6a047ab6",
       "derivedFrom": {
         "platform": "filename",
@@ -4476,7 +4476,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:6d93542977e38a4851fc38d65475b451e89785046a0f168d5efdcf783e343c10",
+      "policyHash": "sha256:d599bbf637667bf03709ba1d63dc83e302f6251bbe7e58d81becac571ef40836",
       "contentHash": "sha256:8f80f798aa06914c6f1bb434e79b4a495d46c47929cc75355e238c92bcc364c8",
       "derivedFrom": {
         "platform": "filename",
@@ -4511,7 +4511,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:537a8965496ae76f70a2dc72840cb5116c3487bca5a16d280ee252fa4c60970c",
+      "policyHash": "sha256:a75e1072263281d0fc09d2abe9a3614819040074ff6cec64d0153e44628bf7f6",
       "contentHash": "sha256:b3f7490712f72f61014d415a95bb7dc04f298e6c7f6db5f3cb35a81674c3f1ab",
       "derivedFrom": {
         "workload": "folder",
@@ -4546,7 +4546,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:c90eca044c792c44671a2f30f1514c4703bcba95875e770ecbabd745412cf686",
+      "policyHash": "sha256:aabb211a2316f155b41534009eb1c0e04ed929c9621b0a5764eac5219c4ae6c4",
       "contentHash": "sha256:fb903e91793d69bdd6cb5837bcbe734a1d2ac227727b193868027ecbc98a2ae9",
       "derivedFrom": {
         "platform": "filename",
@@ -4582,7 +4582,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:a5b174c0bfb597a367df041950f848983e5755bdb62f664534995782fbab28d9",
+      "policyHash": "sha256:fb6c665317b654992f516925f7e8c19a138431751208fe83f71dd644e3db5d61",
       "contentHash": "sha256:cce5f32f3c54db33ce544aafa284d78f98e6d1873aedb5373a3c52972be3d9c8",
       "derivedFrom": {
         "platform": "filename",
@@ -4618,7 +4618,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:61a67d2cd2f4ff24a1550875691a2a775d3df24d0a7b4ee6cfa0d42e5b301ae6",
+      "policyHash": "sha256:2c2e6a2adc4c4a12d4e458db988859de2defb3e9171538e9e50d48f91ca11d4c",
       "contentHash": "sha256:82a43e7e30d57582862a27d3fdbf81f4c3727af80db8fae2d96fbdb70963580e",
       "derivedFrom": {
         "platform": "filename",
@@ -4654,7 +4654,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:c47b3cb3e321bfb0b9af3339f41b63ea43a8d32cf9654c2615c3e4de562648d9",
+      "policyHash": "sha256:ca8c6a344c35394a6835fadcd7000c4d1c0990afc214671da5571bfcd9e6dc8f",
       "contentHash": "sha256:6e2abd4642c65af76f1d1d3f4bb1c1e7da05c06d16175bc80bd24d9e990f3bcd",
       "derivedFrom": {
         "platform": "filename",
@@ -4693,7 +4693,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:e61d82c37e2c0aa3253ef92e5d99f50926160b5206094c7a912e28f3905575fb",
+      "policyHash": "sha256:b1ec03adb251e66403acff424a3b02a04280b42be4ae3d9a436107c32edf9bc0",
       "contentHash": "sha256:fa8d7626fb2a7ee9751cec3b88ab59a57e452650427b3eb39f2251f85e0afd00",
       "derivedFrom": {
         "platform": "filename",
@@ -4728,7 +4728,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:168aa4fa97ce8c917825605ffffb8d9bc9fe1107835d3c8d7b00300f4327e25e",
+      "policyHash": "sha256:e18d09d79d7c30a45d64926e00052e7b442b9029e88514351d5b45b584c8f632",
       "contentHash": "sha256:4cfa02e24b15cc8db1fb756e7a47435a07367c53829dfff59c7137fe937466bc",
       "derivedFrom": {
         "platform": "filename",
@@ -4765,7 +4765,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:7854fff4f875c09b237ccc3eec66319db0151760441b6e9d5216ef24c68e0711",
+      "policyHash": "sha256:a408a0fbb371ca4ca8226567be9f6f1baf8a3b770d73e8ab1d08bda18ff84e8b",
       "contentHash": "sha256:fa8d7626fb2a7ee9751cec3b88ab59a57e452650427b3eb39f2251f85e0afd00",
       "derivedFrom": {
         "platform": "filename",
@@ -4802,7 +4802,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:abae58db3b67cd80b4daa543ee599f445c8a17c3aaef529c3d91fe063728e9dd",
+      "policyHash": "sha256:8c96542b7ce49376525de4b13c8e017fe1f1c61029f61555135644bfd96dcd6f",
       "contentHash": "sha256:059aa5fd3bd693c83a516368d7e81eff8f83c3f6ee9b4a23aae79bb4698c4467",
       "derivedFrom": {
         "platform": "filename",
@@ -4839,7 +4839,7 @@
       "subArea": "Pilot",
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:68bd1121339a377b3a1d78cef2dcf360523fe881e9b14fe5cabe0b7a13c8936d",
+      "policyHash": "sha256:8ec05e2c6b1ffc206c0ee5dd3a82c93737f27f507c422af73039452420e527e6",
       "contentHash": "sha256:863d0a89d55d496f508dab62985821f0cd74eb9f05f92bc6075689e52304ddf2",
       "derivedFrom": {
         "platform": "filename",
@@ -4875,7 +4875,7 @@
       "subArea": "UAT",
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:57d4bef9b8bc32cb11637d57eef208a862ba2c5301786719e578971b5961e67e",
+      "policyHash": "sha256:ddad42ce4050d8845acea3c9902e7652ea139ac80b087305267d650834333330",
       "contentHash": "sha256:67a920ceba7fd9c0319b6a20a1ef7d0f64fb2e168d2f148d931c8262c2c1e941",
       "derivedFrom": {
         "platform": "filename",
@@ -4911,7 +4911,7 @@
       "subArea": "Production",
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:ae2b0424b52a0cd6abba688ddfa8bf63aaa657a96423410dfc6860d11ccdabb8",
+      "policyHash": "sha256:1375b129035ffe21909b2cac01a7924f59af8d61cf14e548d342c761a2955831",
       "contentHash": "sha256:e2891e15a48733ba8b4a7b4287cc7968b5d6898cf67f0d5260d1b34e6f909c60",
       "derivedFrom": {
         "platform": "filename",
@@ -4950,7 +4950,7 @@
       "subArea": "ASR Rules Audit Mode",
       "securityDomain": null,
       "settingCount": 20,
-      "policyHash": "sha256:90e85e598d88fcbd977ca4a8c1da47662b00ed530c89307d28dbbd1ca6eb5b28",
+      "policyHash": "sha256:867797c3147b04127e01b0d34aa704e30ac4e634919485873b2663758e41372c",
       "contentHash": "sha256:8b8bffd2a1d13b35c9b977b1123017c55673662a50d108400a64403bd7e50a7f",
       "derivedFrom": {
         "platform": "filename",
@@ -4986,7 +4986,7 @@
       "subArea": "ASR Rules L2",
       "securityDomain": null,
       "settingCount": 20,
-      "policyHash": "sha256:95a6d5fe958eca50e940772f093c1701118a5faca428757d1579f155e223179d",
+      "policyHash": "sha256:dc0fbf8a315ae80d0dc142c0d863689b4e43978a10e79afdbbc1cbb365930733",
       "contentHash": "sha256:3a030b86e3564146780ffccaa16cd15f3a23e3624ef52a2e137bff44cf929588",
       "derivedFrom": {
         "platform": "filename",
@@ -5022,7 +5022,7 @@
       "subArea": "ASR Rules",
       "securityDomain": null,
       "settingCount": 20,
-      "policyHash": "sha256:748ed94c9d4639380f440adc078c767857fd89115b985bdc70dbc5a7011b0219",
+      "policyHash": "sha256:f8ca639009a0d0859e900bfbb1dda128ef30c817047ab18a8164b6533c7971be",
       "contentHash": "sha256:c39d64ac26f545f10d29827f56624766fda4275e9b740c7091dbab5af4a064a6",
       "derivedFrom": {
         "platform": "filename",
@@ -5062,7 +5062,7 @@
       "subArea": "Exploit Protection",
       "securityDomain": null,
       "settingCount": 1,
-      "policyHash": "sha256:64b1d0cb4e9ba22f4bbd604a67e9cb564ef33fe4b758033b675747a7987fcbb5",
+      "policyHash": "sha256:984613883dbab45d1bd6c42eb52c83e0561c52d599b37b7abafdd49a04aa7a03",
       "contentHash": "sha256:1bf25032607545c9d72843902a8a25fb0b3ca39680860c7ecaa510a26aab8c8a",
       "derivedFrom": {
         "platform": "filename",
@@ -5102,7 +5102,7 @@
       "subArea": "Antivirus Configuration",
       "securityDomain": null,
       "settingCount": 28,
-      "policyHash": "sha256:e5415bb5768aee570cf7014b506ed08593dbeb04f87bae46c9e1fed611989e51",
+      "policyHash": "sha256:ae127ebed284419719ac29b36d44cdf321ad92b4f4c9d00a00f8a29929b9bada",
       "contentHash": "sha256:37292ee2ffe349b0b2708723d6ccae034ad6f2266d68cf7cba91bd28bb155366",
       "derivedFrom": {
         "platform": "filename",
@@ -5143,7 +5143,7 @@
       "subArea": "Security Experience",
       "securityDomain": null,
       "settingCount": 4,
-      "policyHash": "sha256:03b624d35c6029e6046548d824d4aa4e51f6fe12d7f5118b5eba570aca033fcd",
+      "policyHash": "sha256:b61d51de117d49372c7a5e1e5357bd7ea811c9f22576f2b6951c6d8b6a0e0600",
       "contentHash": "sha256:cada4d86ed05412a31ca45f76ea81d5224237e6405cbfee9990d92367ff03156",
       "derivedFrom": {
         "platform": "filename",
@@ -5183,7 +5183,7 @@
       "subArea": "BitLocker BL",
       "securityDomain": null,
       "settingCount": 27,
-      "policyHash": "sha256:126c19337b9bf934db8e6acf0c86ef646c79517852a889d608516628f129704c",
+      "policyHash": "sha256:128f71a204a4e345c07d46aa4d099e006a58aee574775291a2a96e909b991a8c",
       "contentHash": "sha256:c1b6e4308f75db1293b47b802aab74537062a22d0861341cfcda288c4b91d18e",
       "derivedFrom": {
         "platform": "filename",
@@ -5223,7 +5223,7 @@
       "subArea": "Local Administrators",
       "securityDomain": null,
       "settingCount": 6,
-      "policyHash": "sha256:0677ff1ee1aa96e5eda99396a5b439f77a6a2284dc3b77c364e502b6a2085c01",
+      "policyHash": "sha256:8755e9e39e400b1f8bac4dd85a7f93c4208ca55efe0fb436dd7ba11df72c8899",
       "contentHash": "sha256:9d3b3da4c4abbbfb289e28f5650bc6605992bdf75469ea3fff6c3e64b0a3a8eb",
       "derivedFrom": {
         "platform": "filename",
@@ -5263,7 +5263,7 @@
       "subArea": "Firewall Configuration",
       "securityDomain": null,
       "settingCount": 23,
-      "policyHash": "sha256:84c3fb179209c06fe645f6954c94a2ab04eea762741795542a6c5d21a1e605b1",
+      "policyHash": "sha256:00bd5630c91b71be07a985126b71063943c9c4ca5548aa620b6376f3791c5da7",
       "contentHash": "sha256:0ae1e81bebb3690d84056ff2f4045b6dc6ccf37afb097f6772ac4a397d0a993d",
       "derivedFrom": {
         "platform": "filename",
@@ -5303,7 +5303,7 @@
       "subArea": "WHfB Configuration",
       "securityDomain": null,
       "settingCount": 7,
-      "policyHash": "sha256:71cfbdda1df1c9c161cc50ac10908f862cce7eab05a2b8b80b1671c62a09bef4",
+      "policyHash": "sha256:39d3eaadbce16c0bf48426eacda604c01f9efef6778c05a50f2c85db8c933b6c",
       "contentHash": "sha256:34acdaa26fe6d2f20126622b7dd92bc77cb8f6f7a59f313e933757bdc732d240",
       "derivedFrom": {
         "platform": "filename",
@@ -5342,7 +5342,7 @@
       "subArea": "LAPS Configuration",
       "securityDomain": null,
       "settingCount": 6,
-      "policyHash": "sha256:7c38e8dc41633e8a29ffddf7613958d432ee26ec1a548c2d672883400f6851ee",
+      "policyHash": "sha256:6faca68215979d56fda2e4fce13db4032d49e5443a851daadda81c234a0ec51b",
       "contentHash": "sha256:5d7da95cad7ceaf0e30269a790866bc3a9258ddb5c4faf45e28ed376f9d7873e",
       "derivedFrom": {
         "platform": "filename",
@@ -5382,7 +5382,7 @@
       "subArea": "Ring 1 - Pilot",
       "securityDomain": null,
       "settingCount": 3,
-      "policyHash": "sha256:455a4d0b5a6bd783c35d656412733f1dc209e915d4c273e5119ce0b7044c0c22",
+      "policyHash": "sha256:29033e03c8586650ec2452f7bf7cf58ad48bbccbedfeb3202e5aa70fe6a89687",
       "contentHash": "sha256:92c1da6fde51f9d2951fe6e9e58eab1393d84021eb4a438e307fdabab23af729",
       "derivedFrom": {
         "platform": "filename",
@@ -5418,7 +5418,7 @@
       "subArea": "Ring 2 - UAT",
       "securityDomain": null,
       "settingCount": 3,
-      "policyHash": "sha256:1bd9f6ac730766f9686724744364e2a091595b087c9609726188e59d9bb02bec",
+      "policyHash": "sha256:4fdab8e0330874c859a8b85140ed72a318f2a0558a2a3e02812fe713e7413f04",
       "contentHash": "sha256:d8ea0962cbbee0405ea1e93db759c0b2f5b4cb9864628963cea612993297b014",
       "derivedFrom": {
         "platform": "filename",
@@ -5454,7 +5454,7 @@
       "subArea": "Ring 3 - Production",
       "securityDomain": null,
       "settingCount": 3,
-      "policyHash": "sha256:cff9a92d3ede5b77a9f3ef634b8d7d10b3c37b788ef6ca58cd8a512120a637ee",
+      "policyHash": "sha256:c24b8628e7a002771c4f682513ff5cc2365fba8a9e992b5e98659b4727d6a2e6",
       "contentHash": "sha256:676e05e565e2da3cc41d1f8f058421bc973421f9cebf182fd8bf59e3f9e8f466",
       "derivedFrom": {
         "platform": "filename",
@@ -5494,7 +5494,7 @@
       "subArea": "Personal Data Encryption",
       "securityDomain": null,
       "settingCount": 4,
-      "policyHash": "sha256:18e7390b8f2d8f9d4d875c1ff9199977656df9c626f368bfcea098c2e1f52920",
+      "policyHash": "sha256:b18bfc102609e8e0a1cd6c568f17cc47d4124cef222d2a7951f1ab30b2de6009",
       "contentHash": "sha256:2f0e917fd79f8e58689d7c298f86d05317ad30614b9060e425ad6ebe700b9f14",
       "derivedFrom": {
         "platform": "filename",
@@ -5605,7 +5605,7 @@
       "subArea": "Local Administrators",
       "securityDomain": null,
       "settingCount": 6,
-      "policyHash": "sha256:3d5c907085f001006816aed47a8eda9cfc28ffb22b3c901fb50d56c24c8e81d1",
+      "policyHash": "sha256:91c7b1d336620daa3320d49c4fb0c051bd6da1bdc207ca650f91e7c0511229be",
       "contentHash": "sha256:9951e7e6b62157b7969b6449d5a2e1ea842aef451853fe154e54dca091e839e7",
       "derivedFrom": {
         "platform": "filename",
@@ -5642,7 +5642,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:bfb8952005484f869ffd7f8f403f5d7c47044d38896ccb9b2779c9b1b7e164da",
+      "policyHash": "sha256:9f9b2f8233a4c269a784ef1abed5ecfff56223a16e7b06382cf7c45082ac0fa7",
       "contentHash": "sha256:49767ded41370bf0582f7aef41615c12f2c16145eab5de9dc18d25615731df85",
       "derivedFrom": {
         "platform": "filename",
@@ -5677,7 +5677,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:8cf86b85f989b3188ccf0fd949eea652d29a6c2384a10dd6bc9b34cb6a55f09a",
+      "policyHash": "sha256:3a642b652161c098c1141c43052746931886a9e2c8bac7cf37f0b9fa83641ac2",
       "contentHash": "sha256:ce962542190dc43bd209487101bbc12eb5fd5ef80111ccec57691b54aa599352",
       "derivedFrom": {
         "platform": "filename",
@@ -5712,7 +5712,7 @@
       "subArea": null,
       "securityDomain": null,
       "settingCount": 0,
-      "policyHash": "sha256:88d8edb362ced8819c1de9213361048e41bbf583725c52ee26a81068a4ddacc4",
+      "policyHash": "sha256:b9646749f0c4b8472a6fbd3a07806ec35bc1762e538885ca66501e3702dce961",
       "contentHash": "sha256:fcc9bce9822c52d3eefb7b4f4de9780e3f78d154e894788309daf28203b7f8af",
       "derivedFrom": {
         "workload": "folder",
