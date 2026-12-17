@@ -1,14 +1,14 @@
 {
   "secureBootEnabled": false,
-  "earlyLaunchAntiMalwareDriverEnabled": false,
-  "codeIntegrityEnabled": false,
-  "requireHealthyDeviceReport": false,
-  "displayName": "Win - CDW Baseline - Compliance - U - Defender for Endpoint - v3.1",
   "passwordRequiredType": "deviceDefault",
-  "passwordRequired": false,
+  "passwordRequiredToUnlockFromIdle": false,
   "storageRequireEncryption": false,
-  "passwordBlockSimple": false,
-  "bitLockerEnabled": false,
+  "requireHealthyDeviceReport": false,
+  "codeIntegrityEnabled": false,
+  "displayName": "Win - CDW Baseline - Compliance - U - Defender for Endpoint - v3.1",
   "@odata.type": "#microsoft.graph.windows10CompliancePolicy",
-  "passwordRequiredToUnlockFromIdle": false
+  "passwordRequired": false,
+  "earlyLaunchAntiMalwareDriverEnabled": false,
+  "passwordBlockSimple": false,
+  "bitLockerEnabled": false
 }
