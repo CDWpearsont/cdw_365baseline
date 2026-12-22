@@ -1,17 +1,17 @@
 {
-  "description": "Blocks personal (BYOD) iOS/iPadOS device enrolment. Allows corporate-owned supervised devices only. Personal devices are managed via MAM/App Protection rather than MDM enrolment.",
   "@odata.type": "#microsoft.graph.deviceEnrollmentPlatformRestrictionConfiguration",
-  "platformType": "ios",
-  "deviceEnrollmentConfigurationType": "singlePlatformRestriction",
+  "priority": 1,
   "platformRestriction": {
-    "isServerEnrollmentBlocked": true,
+    "osMinimumVersion": "16.0",
+    "osMaximumVersion": null,
     "platformBlocked": false,
     "personalDeviceEnrollmentBlocked": true,
+    "blockedSkus": [],
     "blockedManufacturers": [],
-    "osMaximumVersion": null,
-    "osMinimumVersion": "16.0",
-    "blockedSkus": []
+    "isServerEnrollmentBlocked": true
   },
+  "deviceEnrollmentConfigurationType": "singlePlatformRestriction",
   "displayName": "iOS - CDW Baseline - Enrolment Restriction - Block Personal - v1.0",
-  "priority": 1
+  "platformType": "ios",
+  "description": "Blocks personal (BYOD) iOS/iPadOS device enrolment. Allows corporate-owned supervised devices only. Personal devices are managed via MAM/App Protection rather than MDM enrolment."
 }
