@@ -1,17 +1,17 @@
 {
-  "disableUserStatusTrackingAfterFirstUser": true,
-  "blockDeviceSetupRetryByUser": false,
   "displayName": "ESP CDW Baseline",
-  "allowNonBlockingAppInstallation": true,
-  "allowLogCollectionOnInstallFailure": true,
-  "customErrorMessage": "Setup could not be completed. Please try again or contact your support person for help.",
-  "allowDeviceUseOnInstallFailure": false,
-  "allowDeviceResetOnInstallFailure": true,
-  "showInstallationProgress": true,
+  "installProgressTimeoutInMinutes": 60,
   "description": "",
   "trackInstallProgressForAutopilotOnly": true,
-  "installProgressTimeoutInMinutes": 60,
+  "allowDeviceResetOnInstallFailure": true,
+  "installQualityUpdates": true,
+  "blockDeviceSetupRetryByUser": false,
+  "disableUserStatusTrackingAfterFirstUser": true,
+  "allowLogCollectionOnInstallFailure": true,
+  "showInstallationProgress": true,
   "deviceEnrollmentConfigurationType": "windows10EnrollmentCompletionPageConfiguration",
   "@odata.type": "#microsoft.graph.windows10EnrollmentCompletionPageConfiguration",
-  "installQualityUpdates": true
+  "allowDeviceUseOnInstallFailure": false,
+  "customErrorMessage": "Setup could not be completed. Please try again or contact your support person for help.",
+  "allowNonBlockingAppInstallation": true
 }

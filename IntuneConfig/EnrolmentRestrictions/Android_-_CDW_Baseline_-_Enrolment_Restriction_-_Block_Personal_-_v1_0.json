@@ -1,17 +1,17 @@
 {
-  "description": "Blocks personal (BYOD) Android device enrolment. Allows Android Enterprise corporate-owned devices only. Personal Work Profile (BYOD) is managed via MAM/App Protection rather than MDM enrolment.",
   "@odata.type": "#microsoft.graph.deviceEnrollmentPlatformRestrictionConfiguration",
-  "platformType": "androidForWork",
-  "deviceEnrollmentConfigurationType": "singlePlatformRestriction",
+  "priority": 1,
   "platformRestriction": {
-    "isServerEnrollmentBlocked": true,
+    "osMinimumVersion": "10.0",
+    "osMaximumVersion": null,
     "platformBlocked": false,
     "personalDeviceEnrollmentBlocked": true,
+    "blockedSkus": [],
     "blockedManufacturers": [],
-    "osMaximumVersion": null,
-    "osMinimumVersion": "10.0",
-    "blockedSkus": []
+    "isServerEnrollmentBlocked": true
   },
+  "deviceEnrollmentConfigurationType": "singlePlatformRestriction",
   "displayName": "Android - CDW Baseline - Enrolment Restriction - Block Personal - v1.0",
-  "priority": 1
+  "platformType": "androidForWork",
+  "description": "Blocks personal (BYOD) Android device enrolment. Allows Android Enterprise corporate-owned devices only. Personal Work Profile (BYOD) is managed via MAM/App Protection rather than MDM enrolment."
 }
