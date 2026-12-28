@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:48:40+00:00",
-  "sourceCommit": "48b052ddb6aca8fda2d3fd056a6caae571581733",
+  "generatedAt": "2026-12-28T12:49:30+00:00",
+  "sourceCommit": "7a39466a001bc53660e7c6cd278cee1be47758f9",
   "counts": {
     "policies": 265,
     "bundles": 35,
